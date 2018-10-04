@@ -2,7 +2,7 @@
 If you just want to run steps 1 and 3 on a desktop and use a compute cluster, stop reading this and go to Analysis of BONITA data on a Desktop. For Windows, please read, Running BONITA on a Windows Desktop. 
 
 ## Install Python and Packages
-For mac, please see Mac Python Install Notes below. Please install the lastest version of IntelPython 2 and use the pip to install necessary packages: 
+For mac, please see Mac Python Install Notes below then continue here. Please install the lastest version of IntelPython 2 and use the pip to install necessary packages: 
 * `pip  install --upgrade pip`
 * `pip -v install numpy`
 * `pip install scipy`
